@@ -1,0 +1,10 @@
+## Inspiration page
+---
+#### Behance was our main source of inspiration
+The homepage thumbnail art gave us ideas on how art can be portrayed in a minimilistic manner. 
+
+When you hover over an image in Behance, you some extra information. Our approach was to utilize a continuously moving website when you hover or click on something. As well as how to get minimal amount of information on the onHover. 
+
+We wanted to get some more information when you clicked on a piece of art. This is especially critical when the artist recieves critique. Behance had a scroll down page which we utilized to make an infinite comment/critique section for the artist. 
+
+Electra will have different types of art and artist going through the site. We wanted a way to seperate information in an intuitive way. Behance also had this. 
