@@ -3,7 +3,7 @@
 #### Behance was our main source of inspiration
 The homepage thumbnail art gave us ideas on how art can be portrayed in a minimalistic manner. 
 
-When you hover over an image in Behance, you some extra information. Our approach was to utilize a continuously moving website when you hover or click on something. As well as how to get minimal amount of information on the onHover. 
+When you hover over an image in Behance, you see more information. Our approach was to utilize a continuously moving website when you hover or click on something. As well as how to get minimal amount of information on the onHover. 
 
 We wanted to get some more information when you clicked on a piece of art. This is especially critical when the artist receives critique. Behance had a scroll down page which we utilized to make an infinite comment/critique section for the artist. 
 
