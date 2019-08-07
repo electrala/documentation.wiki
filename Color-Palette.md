@@ -1,5 +1,5 @@
 ## Color Scheme
-[[]]
+[[https://github.com/electrala/imagesForElectra/blob/master/colorChoice4.png]]
 color palette
 
 #### #141414 & #444444
