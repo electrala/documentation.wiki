@@ -1,7 +1,7 @@
 ## Inspiration page
 ---
-[[https://github.com/electrala/imagesForElectra/blob/master/homePage.png]]
 #### Behance was our main source of inspiration
+[[https://github.com/electrala/imagesForElectra/blob/master/homePage.png]]
 The homepage thumbnail art gave us ideas on how art can be portrayed in a minimalistic manner. 
 
 [[https://github.com/electrala/imagesForElectra/blob/master/onHoverAnimation.png]]
