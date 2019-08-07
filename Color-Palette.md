@@ -1,5 +1,5 @@
 ## Color Scheme
-[img]
+[[]]
 color palette
 
 #### #141414 & #444444
