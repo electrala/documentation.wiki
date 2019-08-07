@@ -1,0 +1,14 @@
+## Wednesday:
+* We decided to get organized!
+* **Expectations for this week:**
+1. **Server skeleton code**
+  * New keys: name, email, username, password, field, pronouns, location
+  * Explain progress to everybody (Friday)
+  * Everybody clone repo (Friday)
+2. **Logo**
+  * Voted on blue logo submitted by Ayana on Discord -> Change 'A' to tower
+  * Dandy will make changes & present to group (Friday)
+3. **Wireframes**
+  * Final wireframe discussion (Thursday)
+4. **Organization**
+  * Brennan will organize github & present to group (Thursday)
