@@ -12,7 +12,9 @@
   * Final wireframe discussion (Thursday)
 4. **Organization**
   * Brennan will organize github & present to group (Thursday)
----
+
+***
+
 ## Thursday:
 * We decided on a logo! Thanks Dandy. ❤
 * **User Flow:**
