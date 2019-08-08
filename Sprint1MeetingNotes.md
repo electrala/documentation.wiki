@@ -12,3 +12,11 @@
   * Final wireframe discussion (Thursday)
 4. **Organization**
   * Brennan will organize github & present to group (Thursday)
+---
+## Thursday:
+* We decided on a logo! Thanks Dandy. ❤
+* **User Flow:**
+1. Land on critiques
+2. Click signup/login button
+3. Enter name, email, username, & password
+4. Profile modal pops up, and you can add field, pronouns, location, and picture
