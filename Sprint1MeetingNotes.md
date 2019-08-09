@@ -27,7 +27,7 @@
 
 ## Friday:
 * Naming convention for server
-* Remember to comment our code!
+* Remember to comment your code!
 * **Github workflow:**
 1. Create branch (lastname-feature)
 2. Design a test for your feature
