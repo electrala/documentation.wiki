@@ -26,7 +26,6 @@
 ***
 
 ## Friday:
-* Naming convention for server files
 * Remember to comment your code!
 * **Github workflow:**
 1. Create branch (lastname-feature)
