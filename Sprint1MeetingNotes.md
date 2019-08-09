@@ -22,3 +22,16 @@
 2. Click signup/login button
 3. Enter name, email, username, & password
 4. Profile modal pops up, and you can add field, pronouns, location, and picture
+
+***
+
+## Friday:
+* Naming convention for server
+* Remember to comment our code!
+* **Github workflow:**
+1. Create branch (lastname-feature)
+2. Design a test for your feature
+3. Do the code
+4. Push it
+5. Have scrum master review it
+6. Merge to master!
