@@ -9,6 +9,6 @@
 * Add image to database
 * Add userId to image
 * Open img in new tab
-* title, description, question, genre
+* title, description, questions, genre
 ***
 **Research:** Reddit & Stack Overflow
