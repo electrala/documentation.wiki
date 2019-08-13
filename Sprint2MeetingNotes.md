@@ -1,9 +1,10 @@
 # Monday:
-## Planning:
+## Plans:
 * Logo - adjust tower size
-* Presentation Feedback - Should we have an SPA?, branding, make ppts on Thursdays, & practice!
-* Upload Feature
+* Presentation feedback - Should we have an SPA?, branding, make ppts on Thursdays, & practice!
+* Upload feature
 * Comments
+* Diagram database & user flow
 ## Uploading:
 * Add image to database
 * Add userId to image
