@@ -21,4 +21,4 @@ Passport is authentication middleware for Node.js. As it’s extremely flexible 
 
 ### Websites
 - https://medium.com/quick-code/handling-authentication-and-authorization-with-node-7f9548fedde8
-- 
+- http://www.passportjs.org/packages/passport-jwt/
