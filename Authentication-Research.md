@@ -20,5 +20,9 @@ Passport is authentication middleware for Node.js. As it’s extremely flexible 
 
 
 ### Websites
+Node
 - https://medium.com/quick-code/handling-authentication-and-authorization-with-node-7f9548fedde8
+Passport and JSON Web Token
 - http://www.passportjs.org/packages/passport-jwt/
+Bycrypt - for hashing and salting passwords and sensitive information
+- https://www.npmjs.com/package/bcrypt
