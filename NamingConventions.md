@@ -1,5 +1,5 @@
 * Wiki: FirstLetterCapital
-
+---
 ### Server Files
 * Routes: users.routes.js, critiques.routes.js, etc.
 * Controllers: users.controller.js, critiques.controller.js, etc.
@@ -9,5 +9,5 @@
 * Meta Router: usersRouter, critiquesRouter, etc.
 * Router: users, critiques, etc.
 * Controller: Users, Critiques, etc.
-
+---
 * Variables: snake_case (You'll have to put /* eslint-disable camelcase */ at the top of your file)
