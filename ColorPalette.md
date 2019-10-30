@@ -12,6 +12,10 @@ This "warm" color is used to create a sense of energy, happiness, creativity and
 The "cool" color is used to create a sense of calmness, relaxation, and professionalism. This will be primarily used for the critique.
 
 #### All these hexcodes are in the root in style.css. In order to use the variables just insert var(--electra-color) into the properties values. 
+
+#### All color variables being stated in the root file
+![](https://github.com/electrala/documentation/blob/master/Images/code-hexcode-root%20documentation.png)
+#### Variable being used in a property 
 ![](https://github.com/electrala/documentation/blob/master/Images/code-hexcode%20documentation.png
 )
 
