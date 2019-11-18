@@ -1,7 +1,7 @@
 ### Friday, November 15th
 - Move functions/axios calls into separate files
   - Lib folders for each component
-  - Store funcs/axios call in lib folders
+  - Store funcs/axios calls in lib folders
 - Code reviews every Friday:
   - List features we worked on during the week
   - Review by feature
